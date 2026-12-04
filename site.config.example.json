@@ -1,0 +1,48 @@
+{
+  "base": "https://www.mk-service.cn",
+  "pages": [
+    "/",
+    "/about/",
+    "/free-audit/",
+    "/blog/",
+    "/services/geo/",
+    "/services/google-seo/",
+    "/blog/what-is-geo-ai-search/",
+    "/blog/5-mistakes-export-site/",
+    "/blog/seo-vs-alibaba/"
+  ],
+  "brand": {
+    "cn": "阿戴的外贸工作室",
+    "en": "MK Foreign Trade Service",
+    "domain": "mk-service.cn"
+  },
+  "ai_bots": [
+    "GPTBot",
+    "ChatGPT-User",
+    "OAI-SearchBot",
+    "ClaudeBot",
+    "PerplexityBot",
+    "Google-Extended",
+    "CCBot",
+    "Baiduspider",
+    "Bytespider",
+    "YisouSpider"
+  ],
+  "profiles": {
+    "知乎": "",
+    "微信公众号": "",
+    "B站": "",
+    "百家号": "",
+    "小红书": "",
+    "LinkedIn": "",
+    "YouTube": "",
+    "Reddit": "",
+    "Quora": ""
+  },
+  "targets": {
+    "sitemap_urls_min": 0,
+    "h1_max_chars": 40,
+    "faq_pages_min": 0,
+    "sameas_min": 0
+  }
+}

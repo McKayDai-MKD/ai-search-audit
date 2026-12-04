@@ -1,0 +1,5 @@
+reports/
+snapshots/
+latest.json
+site.config.json
+__pycache__/

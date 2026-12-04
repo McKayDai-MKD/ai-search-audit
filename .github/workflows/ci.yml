@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Compile
+        run: python -m py_compile audit.py
+      - name: Smoke test against a stable site
+        run: |
+          cp site.config.example.json site.config.json
+          python audit.py --base https://example.com --quiet || true
+          test -f reports/*.md && echo "report written"
